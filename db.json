@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "97252962-60b0-422b-af56-b356f821d1e4",
+      "name": "hddgd",
+      "email": "hsg",
+      "password": "bsbvvs",
+      "email_verified": false
+    },
+    {
+      "id": "86c09dcc-c387-4707-8402-01562d236214",
+      "name": "rex",
+      "email": "abhsv",
+      "password": "bsbvvs",
+      "email_verified": true
+    },
+    {
+      "id": "87d1884e-8bdd-4550-a861-51466264d56b",
+      "name": "jtjht",
+      "email": "abhsyu",
+      "password": "bsbvvdd",
+      "email_verified": true
+    },
+    {
+      "name": "emeka",
+      "email": "emeka@gmail.com",
+      "password": "ghejen",
+      "email_verified": false
+    },
+    {
+      "name": "emeka",
+      "email": "emegmail.com",
+      "password": "ghejen",
+      "email_verified": false
+    },
+    {
+      "id": "15fe7ef6-e098-439f-94ca-517ec376308a",
+      "name": "hbghh",
+      "email": "ntbh",
+      "password": "hrtg",
+      "email_verified": false
+    }
+  ],
+  "restaurants": [],
+  "categories": [
+    {
+      "name": "pizza"
+    },
+    {
+      "name": "cake"
+    }
+  ],
+  "food_items": [],
+  "orders": [],
+  "otps": [
+    {
+      "id": "212fd251-aa20-4bca-8f6d-9376030399ba",
+      "user_id": "97252962-60b0-422b-af56-b356f821d1e4",
+      "code": "463563"
+    },
+    {
+      "id": "bdb30933-ba1a-427d-8b7d-05361fa13417",
+      "user_id": "86c09dcc-c387-4707-8402-01562d236214",
+      "code": "193378"
+    },
+    {
+      "id": "a8820246-49c1-4a03-b304-981ab89d692b",
+      "user_id": "87d1884e-8bdd-4550-a861-51466264d56b",
+      "code": "760961"
+    },
+    {
+      "user_id": "15fe7ef6-e098-439f-94ca-517ec376308a",
+      "code": "252425"
+    }
+  ]
+}
